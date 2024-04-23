@@ -1,0 +1,18 @@
+Modelleme:
+3 üretim noktasına sahip (İstanbul, İzmir, Malatya) işletmenin 4 deposu (İstanbul, Ankara, İzmir, Malatya) bulunmaktadır. Bu 4 depodan beslenen 13 ana bayi (İstanbul 4, Ankara, Mersin, Konya, İzmir, Samsun, Malatya, Bursa, Erzincan, Şanlıurfa) üzerinden 81 ile dağıtım yapılmaktadır. Yapılan modellemede 7 ana hat üzerindeki 41XX noktada ödeme yapılması ön görülmektedir. Bu noktalar:
+
+
+
+Noktalar belirlenirken ana hat üzerinde devam eden nakliye operasyonu sırasında her 50 km’de bir ödeme yapılması tasarlanmıştır. IoT cihazlarından alınan veriler veritabanına işlenerek kontrol noktalarına ulaşıldığında belirlenen ücretin 50 km’lik kısmı ilgili firmaya aktarılmaktadır. Aktarım işlemleri için etherium akıllı kontrat (smart contract) kullanımı tasarlanmıştır.
+
+Hata ayıklaması yapılabilmesi için 7 ana hattın kontrol noktası bağlantıları veritabanında belirlenmiştir. Olası farklı güzergah kullanılması durumlarında bu hata ayıklama sistemi devreye girmektedir. Nakliye personelinin insiyatif kullanarak farklı bir güzergah kullanması durumunda kayıtlı en son kontrol noktası ile mevcut kontrol noktası arasında kalan kontrol noktalarına ait ücretler ödenmektedir.
+Beklenmeyen gecikmeler yaşanması durumu ise tahmini yolculuk süresine eklenen süreler aşılmadığı sürece sistem normal işleyişinde devam etmektedir. Bu süreler aşıldığında ise sistem alarm üreterek takip merkezini uyarmaktadır.
+
+Veri aktarımı için 2 farklı IoT cihazı kullanılması ön görülmektedir. Bunlardan birincisi lojistik operasyonun işletmenin kendi araçları ile yapması durumunda kullanılacak olan sistemdir. Bu sistem hücresel bağlantı üzerinden enlem-boylam bilgisini merkezi sisteme direkt olarak yazan daha önceden sisteme tanımlanmış güvenli ve araca entegre olarak çalışan sistemdir. Lojistik operasyonunun dış kaynak kullanılarak yapılması durumunda ise depolarda araca mobil cihazların teslimi ve varış noktasında geri alınması ilkesi benimsenmiştir.
+
+Örneğin, İstanbul depodan Mersin bayiye yapılacak nakliye işlemi için 21 kontrol noktası bulunmaktadır. Blokzincire aktarım nakliye işlemi başlamadan yapılarak ilgili kişinin/kurumun hesabına aktarım için ilgili parametreler akıllı kontrata yüklenmektedir. Bir modellemede her kontrol noktasında 1000 TL aktarılması düşünülerek akıllı kontratın her bir işlemi 1000 TL olarak hesaba aktarım olarak konfigürasyon yapılmıştır. 20 kontrol noktası geçildiğinde kalan 10.000 TL’lik mebla ise teslimatın doğru yapıldığının kontrolünün yapılması ve sisteme bu şekilde girişinin yapılması sonrası hesaba aktarılmaktadır.
+
+Günümüz teknolojik gelişmeleri göz önüne alındığında bu sistemin demiryolu taşımacılığı, hava nakliye vasıtaları ve deniz yolu taşımacılığını da düşünerek genişletilmesi planlanmaktadır.
+Lojistik operasyonunun birden fazla parametresini göz önünde bulundurarak tedarikçi/müşteri taleplerinin ve faturalarının dijital ortamda hazırlanması işlemleri de sistem tarafından otomatik yapılmaktadır. İrsaliye faturaları nakliye öncesi hazırlanmakta ve nakliye personeline teslim edilmektedir.
+
+Bu modellemede depolarda yaşanabilecek stok eksikliklerinin üretim birimlerinden karşılanması ön görülmektedir. Üretim birimlerinden eksik stoğun tamamlanması işlemi tahmin edileceği üzere fazladan maliyet olarak karşımıza çıkacaktır. Bu maliyetlerin düşürülmesi için bayilerden gelen talepler sistemde 5 yıl süreyle tutulmaktadır. Bir yıldan önceki veriler belirlenen üst bilgilerin (mevsimsel ya da çeyreklik veriler, yıllık toplam siparişler, daha önceden yapılmış lojistik faaliyetleri… gibi) ayrıştırılması ile özet bilgi olarak saklanmaktadır. Daha eski veriler ise sistemin daha efektif çalışabilmesi için arşivlenmektedir.
