@@ -1,0 +1,12 @@
+IoT Gateway Uygulamaları
+
+Saha cihazlarından alınacak verilerin güvenliğinin garanti altına alınması ile endüstri 4.0 başlığı altında değerlendirilen karanlık fabrikalar (akıllı fabrikalar) yaklaşımı mümkün hale gelmektedir. Bu yaklaşımın gerçeklenmesi için saldırıya ve manipülasyona açık genel erişim ağlarından endüstriyel sistemlerin yönetilebilmesi mümkün hale gelmektedir. Bu yaklaşımın tamamlayıcı diğer ögeleri siber-fiziksel sistemlerin uzaktan kontrolü ya da takibi, üretim süreçlerinin takibi, tedarik süreçlerinin uzaktan ve robotlar aracılığıyla yapılabilmesi, siparişlerin hazırlanması ve lojistik faaliyetlerin uzaktan yapılabilmesidir. Bu bağlamda; IoT Gateway aracılığıyla robot kol kontrolü, AGV (Automated Guided Vehicle - Otomatik Yönlendirmeli Araçlar) marifetiyle insansız depo yönetimi ve üretim hattı beslenmesi, IoT cihazları ile lojistik faaliyet kontrolü uygulamaları ele alınacaktır.
+
+
+1. IoT Gateway Aracılığıyla Robot Kol Kontrolü
+
+Robot kollar günümüz sanayi işletmelerinde yoğun olarak kullanılan otomasyon bileşenleridir. Bu araçlar sayesinde insan gücü ile yapılan birçok tehlikeli ve zor görevler insan hayatını tehlikeye atmadan, iş sağlığı ve güvenliği ilkelerine uygun olarak kolayca yapılabilmektedir.
+
+Geleneksel yöntemlerde robot kollar belirli üreticiler tarafından üretilip kullanılacağı iş türüne ve fonksiyonaliteye göre programlanıp kullanıma sunulmaktadır. Bu cihazlar genel olarak modüler değildir ve dene-yap modelinde test edilerek kullanıma sunulur. Yazılımları işe özel optimize edildiğinden farklı ürünlerin üretimi için yeniden optimizasyon gerektirmektedir. Bu işlemlerde zaman alan, tecrübe gerektiren, bir başkası tarafından kısa sürede yapılamayan işlemlerdir.
+
+Sanayi devrimi öncesi PLC (Programmable Logic Controller – Programlanabilir Mantıksal Denetleyici) ile kontrol edilen robot kolları IoT cihazları ile de gerçeklenebilir. IoT cihazları kullanılarak robot kol üretiminin tercih edilmesinin genel kullanım ağ yapılarıyla entegrasyonunu kolaylaştırabilecek bir yanı bulunmaktadır. Ülkemizde kullanılan güncel robot kol yapıları daha çok kökeni yurt dışında bulunan uluslararası firmalar tarafından üretilmektedir. IoT cihazları kullanılarak bu yapıların ülkemizde üretilmesi hem bilgi birikiminin artmasına hem de maliyetlerin düşmesine yardımcı olacaktır.
