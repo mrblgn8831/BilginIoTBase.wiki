@@ -1,7 +1,11 @@
 K: Sipariş maliyeti
+
 D: Sipariş miktarı
+
 h: Elde bulundurma maliyeti
+
 Ekonomik sipariş miktarı: y = √(2.K.D/h)
+
 Sipariş sıklığı: t = y / D
 
 13 bayi için bu değerler hesaplandığında yıllık 100'ün üzerinde nakliye işlemi yapılması gerekliliği ortaya çıkmaktadır. Bu işlemin tek bir araçla yapılamayacağı görülmektedir. İki araç ile simülasyonun yapılmasına karar verilmiştir.
